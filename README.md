@@ -22,6 +22,10 @@
 [**v3 → v4 guide →**](https://gfazioli.github.io/react-toggle/upgrade/) ・
 [**Changelog**](./CHANGELOG.md)
 
+---
+
+[<kbd> <br/> ❤️ If this component has been useful to you or your team, please consider becoming a sponsor <br/> </kbd>](https://github.com/sponsors/gfazioli?o=esc)
+
 </div>
 
 <div align="center">
@@ -184,11 +188,11 @@ MIT — © Giovambattista Fazioli
 
 If this project saves you time, consider [sponsoring on GitHub](https://github.com/sponsors/gfazioli) — it directly supports continued maintenance and new releases.
 
-<p align="center">
-  <a href="https://github.com/sponsors/gfazioli">
-    <img src="https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=GitHub&color=%23fe8e86" alt="Sponsor on GitHub" />
-  </a>
-</p>
+<div align="center">
+
+[<kbd> <br/> ❤️ If this component has been useful to you or your team, please consider becoming a sponsor <br/> </kbd>](https://github.com/sponsors/gfazioli?o=esc)
+
+</div>
 
 ---
 
